@@ -1,0 +1,6 @@
+{
+  "name": "EHR & Billing Practice Simulator",
+  "description": "Valicrix clinical EHR dashboard and charge slip billing simulator with AI claim audit rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
